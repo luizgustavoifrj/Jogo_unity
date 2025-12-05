@@ -1,0 +1,1352 @@
+fileFormatVersion: 2
+guid: c54cc02426657bd45bf8de0c0342b55d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2525211952058954719
+    second: pixel-clouds-set-night-game-background_0
+  - first:
+      213: 7184616191416881364
+    second: pixel-clouds-set-night-game-background_1
+  - first:
+      213: 4894392326760120982
+    second: pixel-clouds-set-night-game-background_2
+  - first:
+      213: -8750580669866027718
+    second: pixel-clouds-set-night-game-background_3
+  - first:
+      213: -9191442913216059384
+    second: pixel-clouds-set-night-game-background_4
+  - first:
+      213: 2495071535288453319
+    second: pixel-clouds-set-night-game-background_5
+  - first:
+      213: -8100825701808883009
+    second: pixel-clouds-set-night-game-background_6
+  - first:
+      213: -6020894681260624337
+    second: pixel-clouds-set-night-game-background_7
+  - first:
+      213: -990271405987093370
+    second: pixel-clouds-set-night-game-background_8
+  - first:
+      213: 3749078029444636321
+    second: pixel-clouds-set-night-game-background_9
+  - first:
+      213: -1929902925098808216
+    second: pixel-clouds-set-night-game-background_10
+  - first:
+      213: 7032247959404358535
+    second: pixel-clouds-set-night-game-background_11
+  - first:
+      213: 451651034976352689
+    second: pixel-clouds-set-night-game-background_12
+  - first:
+      213: -820909761922755642
+    second: pixel-clouds-set-night-game-background_13
+  - first:
+      213: 8317657408279602609
+    second: pixel-clouds-set-night-game-background_14
+  - first:
+      213: -5756612190370319964
+    second: pixel-clouds-set-night-game-background_15
+  - first:
+      213: -6823037444757543107
+    second: pixel-clouds-set-night-game-background_16
+  - first:
+      213: -8060011419993087542
+    second: pixel-clouds-set-night-game-background_17
+  - first:
+      213: -7681881339619369043
+    second: pixel-clouds-set-night-game-background_18
+  - first:
+      213: -350025231112407669
+    second: pixel-clouds-set-night-game-background_19
+  - first:
+      213: 2269574082873182419
+    second: pixel-clouds-set-night-game-background_20
+  - first:
+      213: -8538845282675062739
+    second: pixel-clouds-set-night-game-background_21
+  - first:
+      213: 2701281899088792413
+    second: pixel-clouds-set-night-game-background_22
+  - first:
+      213: 790593501023171941
+    second: pixel-clouds-set-night-game-background_23
+  - first:
+      213: -8219025237484582374
+    second: pixel-clouds-set-night-game-background_24
+  - first:
+      213: -7663061182256056569
+    second: pixel-clouds-set-night-game-background_25
+  - first:
+      213: -987847683447454996
+    second: pixel-clouds-set-night-game-background_26
+  - first:
+      213: -6727772182391952773
+    second: pixel-clouds-set-night-game-background_27
+  - first:
+      213: 2422840841751041815
+    second: pixel-clouds-set-night-game-background_28
+  - first:
+      213: -1986660688955098741
+    second: pixel-clouds-set-night-game-background_29
+  - first:
+      213: -8895154804192051371
+    second: pixel-clouds-set-night-game-background_30
+  - first:
+      213: -4728830461730810672
+    second: pixel-clouds-set-night-game-background_31
+  - first:
+      213: -2324673692373978520
+    second: pixel-clouds-set-night-game-background_32
+  - first:
+      213: -2595844296426487758
+    second: pixel-clouds-set-night-game-background_33
+  - first:
+      213: -6642690418661089312
+    second: pixel-clouds-set-night-game-background_34
+  - first:
+      213: -4429073043042493753
+    second: pixel-clouds-set-night-game-background_35
+  - first:
+      213: 6134446989188035105
+    second: pixel-clouds-set-night-game-background_36
+  - first:
+      213: 2021481708373882548
+    second: pixel-clouds-set-night-game-background_37
+  - first:
+      213: -2250978437362842669
+    second: pixel-clouds-set-night-game-background_38
+  - first:
+      213: 7421327549494690874
+    second: pixel-clouds-set-night-game-background_39
+  - first:
+      213: 2776232059349103767
+    second: pixel-clouds-set-night-game-background_40
+  - first:
+      213: -6883324178491926505
+    second: pixel-clouds-set-night-game-background_41
+  - first:
+      213: 848204547149747758
+    second: pixel-clouds-set-night-game-background_42
+  - first:
+      213: -8116171539277765902
+    second: pixel-clouds-set-night-game-background_43
+  - first:
+      213: -6220928300800542303
+    second: pixel-clouds-set-night-game-background_44
+  - first:
+      213: -3809875898851969507
+    second: pixel-clouds-set-night-game-background_45
+  - first:
+      213: 8295677265498924719
+    second: pixel-clouds-set-night-game-background_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_0
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 456
+        width: 276
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c84f6db15a4fcd0800000000000000
+      internalID: -2525211952058954719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_1
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 520
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d05ce04c52e4b360800000000000000
+      internalID: 7184616191416881364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_2
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 511
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6924febb3ef5ce340800000000000000
+      internalID: 4894392326760120982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 455
+        width: 312
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a355c3a4e31bf8680800000000000000
+      internalID: -8750580669866027718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_4
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 511
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808a9786e5f617080800000000000000
+      internalID: -9191442913216059384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_5
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 454
+        width: 177
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c88e06875640a220800000000000000
+      internalID: 2495071535288453319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_6
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 443
+        width: 220
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbab358b1f5149f80800000000000000
+      internalID: -8100825701808883009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_7
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 467
+        width: 98
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26fb6dff2c717ca0800000000000000
+      internalID: -6020894681260624337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_8
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 502
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684a9e62769d142f0800000000000000
+      internalID: -990271405987093370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_9
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 489
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aed444ba96670430800000000000000
+      internalID: 3749078029444636321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_10
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 471
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c8f72c38b9735e0800000000000000
+      internalID: -1929902925098808216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_11
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 426
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b23c8b240979160800000000000000
+      internalID: 7032247959404358535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 371
+        width: 197
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9f33e2936944600800000000000000
+      internalID: 451651034976352689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_13
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 421
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c391ffbbea8b94f0800000000000000
+      internalID: -820909761922755642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_14
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 409
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5e6ef08514e6370800000000000000
+      internalID: 8317657408279602609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_15
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 390
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a13b4376b76c10b0800000000000000
+      internalID: -5756612190370319964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_16
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 338
+        width: 148
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37a9001893bf41a0800000000000000
+      internalID: -6823037444757543107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_17
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 393
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac168b93156152090800000000000000
+      internalID: -8060011419993087542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_18
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 381
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf19493f99746590800000000000000
+      internalID: -7681881339619369043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_19
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 324
+        width: 311
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85fe1528e5742bf0800000000000000
+      internalID: -350025231112407669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_20
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 374
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8c6198a952f7f10800000000000000
+      internalID: 2269574082873182419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_21
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 294
+        width: 440
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d280226c47def7980800000000000000
+      internalID: -8538845282675062739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_22
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 381
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b41614391ec7520800000000000000
+      internalID: 2701281899088792413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_23
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 260
+        width: 313
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565f736b990c8fa00800000000000000
+      internalID: 790593501023171941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_24
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 318
+        width: 191
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ac2cfb71820fd80800000000000000
+      internalID: -8219025237484582374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_25
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 324
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707fa83947657a590800000000000000
+      internalID: -7663061182256056569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_26
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 317
+        width: 112
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce20ce704c57a42f0800000000000000
+      internalID: -987847683447454996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_27
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 292
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ae5ca68d622a2a0800000000000000
+      internalID: -6727772182391952773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_28
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 287
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71711e7a8e8af9120800000000000000
+      internalID: 2422840841751041815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_29
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 237
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89399111a6fd64e0800000000000000
+      internalID: -1986660688955098741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_30
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 271
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ff50a85df0e8480800000000000000
+      internalID: -8895154804192051371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_31
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 218
+        width: 205
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d41d7ddfb1df5eb0800000000000000
+      internalID: -4728830461730810672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_32
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 268
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8627a5be7991dbfd0800000000000000
+      internalID: -2324673692373978520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 257
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2308643ad55b9fbd0800000000000000
+      internalID: -2595844296426487758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_34
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 74
+        width: 462
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef90da324c60d3a0800000000000000
+      internalID: -6642690418661089312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_35
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 225
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca91399885c882c0800000000000000
+      internalID: -4429073043042493753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_36
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 192
+        width: 83
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1227404f80fe12550800000000000000
+      internalID: 6134446989188035105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_37
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 230
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6339b47eebd0c10800000000000000
+      internalID: 2021481708373882548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_38
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 218
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d38ce3990be2c0e0800000000000000
+      internalID: -2250978437362842669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_39
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 218
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34837d161addf660800000000000000
+      internalID: 7421327549494690874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_40
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 144
+        width: 192
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794fd8f4958278620800000000000000
+      internalID: 2776232059349103767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_41
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 29
+        width: 326
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718912b01258970a0800000000000000
+      internalID: -6883324178491926505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_42
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 185
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e265bb9aa8d65cb00800000000000000
+      internalID: 848204547149747758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_43
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 154
+        width: 112
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2a6318cf09d5f80800000000000000
+      internalID: -8116171539277765902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_44
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 180
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9fb999ba2daa9a0800000000000000
+      internalID: -6220928300800542303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_45
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 29
+        width: 441
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d163b9a3e0a902bc0800000000000000
+      internalID: -3809875898851969507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-clouds-set-night-game-background_46
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 20
+        width: 240
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6e855458a202370800000000000000
+      internalID: 8295677265498924719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixel-clouds-set-night-game-background_0: -2525211952058954719
+      pixel-clouds-set-night-game-background_1: 7184616191416881364
+      pixel-clouds-set-night-game-background_10: -1929902925098808216
+      pixel-clouds-set-night-game-background_11: 7032247959404358535
+      pixel-clouds-set-night-game-background_12: 451651034976352689
+      pixel-clouds-set-night-game-background_13: -820909761922755642
+      pixel-clouds-set-night-game-background_14: 8317657408279602609
+      pixel-clouds-set-night-game-background_15: -5756612190370319964
+      pixel-clouds-set-night-game-background_16: -6823037444757543107
+      pixel-clouds-set-night-game-background_17: -8060011419993087542
+      pixel-clouds-set-night-game-background_18: -7681881339619369043
+      pixel-clouds-set-night-game-background_19: -350025231112407669
+      pixel-clouds-set-night-game-background_2: 4894392326760120982
+      pixel-clouds-set-night-game-background_20: 2269574082873182419
+      pixel-clouds-set-night-game-background_21: -8538845282675062739
+      pixel-clouds-set-night-game-background_22: 2701281899088792413
+      pixel-clouds-set-night-game-background_23: 790593501023171941
+      pixel-clouds-set-night-game-background_24: -8219025237484582374
+      pixel-clouds-set-night-game-background_25: -7663061182256056569
+      pixel-clouds-set-night-game-background_26: -987847683447454996
+      pixel-clouds-set-night-game-background_27: -6727772182391952773
+      pixel-clouds-set-night-game-background_28: 2422840841751041815
+      pixel-clouds-set-night-game-background_29: -1986660688955098741
+      pixel-clouds-set-night-game-background_3: -8750580669866027718
+      pixel-clouds-set-night-game-background_30: -8895154804192051371
+      pixel-clouds-set-night-game-background_31: -4728830461730810672
+      pixel-clouds-set-night-game-background_32: -2324673692373978520
+      pixel-clouds-set-night-game-background_33: -2595844296426487758
+      pixel-clouds-set-night-game-background_34: -6642690418661089312
+      pixel-clouds-set-night-game-background_35: -4429073043042493753
+      pixel-clouds-set-night-game-background_36: 6134446989188035105
+      pixel-clouds-set-night-game-background_37: 2021481708373882548
+      pixel-clouds-set-night-game-background_38: -2250978437362842669
+      pixel-clouds-set-night-game-background_39: 7421327549494690874
+      pixel-clouds-set-night-game-background_4: -9191442913216059384
+      pixel-clouds-set-night-game-background_40: 2776232059349103767
+      pixel-clouds-set-night-game-background_41: -6883324178491926505
+      pixel-clouds-set-night-game-background_42: 848204547149747758
+      pixel-clouds-set-night-game-background_43: -8116171539277765902
+      pixel-clouds-set-night-game-background_44: -6220928300800542303
+      pixel-clouds-set-night-game-background_45: -3809875898851969507
+      pixel-clouds-set-night-game-background_46: 8295677265498924719
+      pixel-clouds-set-night-game-background_5: 2495071535288453319
+      pixel-clouds-set-night-game-background_6: -8100825701808883009
+      pixel-clouds-set-night-game-background_7: -6020894681260624337
+      pixel-clouds-set-night-game-background_8: -990271405987093370
+      pixel-clouds-set-night-game-background_9: 3749078029444636321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
